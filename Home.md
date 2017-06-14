@@ -21,7 +21,7 @@
 * [Sesión 3: Diseño 2D (II)](https://goo.gl/photos/hV4wpc7ZxqhZyiA77)
 * [Sesión 4: Paso 2D al 3D](https://goo.gl/photos/uubsoftpiw1SckEX9)
 * [Sesión 5: Diseño 3D](https://goo.gl/photos/TdMZwfXPs2VPTQbr9)
-* Sesión 6: Electrónica()
+* [Sesión 6: Electrónica](https://goo.gl/photos/NUeHxKihk9eGFZCW7)
 * Sesión 7: Proyectos I
 * Sesión 8: Proyectos II
 * Sesión 9: Proyectos III
