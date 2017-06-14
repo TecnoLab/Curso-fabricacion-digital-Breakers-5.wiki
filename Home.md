@@ -25,7 +25,7 @@
 * Sesión 7: Proyectos I
 * Sesión 8: Proyectos II
 * Sesión 9: Proyectos III
-* [Sesión 10: Proyectos IV()
+* Sesión 10: Proyectos IV()
 
 ## Máquinas y Equipos
 
