@@ -19,7 +19,7 @@
 * [Sesión 1: Kick-off](https://goo.gl/photos/ss3WumuG7KjsGh7i8)
 * [Sesión 2: Diseño 2D (I)](https://goo.gl/photos/U8kCpgstgWF31mEm7)
 * [Sesión 3: Diseño 2D (II)](https://goo.gl/photos/hV4wpc7ZxqhZyiA77)
-* Sesión 4: Paso 2D al 3D()
+* [Sesión 4: Paso 2D al 3D](https://goo.gl/photos/uubsoftpiw1SckEX9)
 * Sesión 5: Diseño 3D()
 * Sesión 6: Electrónica()
 * Sesión 7: Proyectos I
