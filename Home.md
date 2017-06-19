@@ -23,7 +23,7 @@
 * [Sesión 5: Diseño 3D](https://goo.gl/photos/TdMZwfXPs2VPTQbr9)
 * [Sesión 6: Electrónica](https://goo.gl/photos/NUeHxKihk9eGFZCW7)
 * Sesión 7: Proyectos I
-* Sesión 8: Proyectos II
+* [Sesión 8: Proyectos II](https://goo.gl/photos/ReKN2JbDiwCcM4936)
 * Sesión 9: Proyectos III
 * Sesión 10: Proyectos IV()
 
