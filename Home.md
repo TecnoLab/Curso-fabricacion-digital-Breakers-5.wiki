@@ -25,7 +25,7 @@
 * Sesión 7: Proyectos I
 * Sesión 8: Proyectos II
 * [Sesión 9: Proyectos III](https://goo.gl/photos/ReKN2JbDiwCcM4936)
-* [Sesión 10: Visita a MediaLab Prado y Makespace Madrid]()
+* [Sesión 10: Visita a MediaLab Prado y Makespace Madrid](https://goo.gl/photos/98DJ5J5QpMShXVLz6)
 
 ## Máquinas y Equipos
 
