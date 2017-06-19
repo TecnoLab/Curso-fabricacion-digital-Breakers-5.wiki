@@ -23,9 +23,9 @@
 * [Sesión 5: Diseño 3D](https://goo.gl/photos/TdMZwfXPs2VPTQbr9)
 * [Sesión 6: Electrónica](https://goo.gl/photos/NUeHxKihk9eGFZCW7)
 * Sesión 7: Proyectos I
-* [Sesión 8: Proyectos II](https://goo.gl/photos/ReKN2JbDiwCcM4936)
-* Sesión 9: Proyectos III
-* Sesión 10: Proyectos IV()
+* Sesión 8: Proyectos II
+* [Sesión 9: Proyectos III](https://goo.gl/photos/ReKN2JbDiwCcM4936)
+* [Sesión 10: Visita a MediaLab Prado y Makespace Madrid]()
 
 ## Máquinas y Equipos
 
